@@ -1,5 +1,5 @@
 {% set name = "fastapi-pagination" %}
-{% set version = "0.16.3" %}
+{% set version = "0.16.4" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/fastapi_pagination-{{ version }}.tar.gz
-  sha256: 881bc0c2f389346afbff8ea6359f511cda6afbc71ad07baff1c60617fa54dd8b
+  sha256: ca4aa47c9de21c77745413ec3a7d75c9f2cc0a34d2c7868f89d1f37de079f97b
 
 
 build:
